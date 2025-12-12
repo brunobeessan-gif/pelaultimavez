@@ -1,0 +1,5 @@
+{
+  "name": "Spotfy Clone (Local Player)",
+  "description": "A high-fidelity Spotify clone with local folder upload capabilities and Gemini-powered playlist analysis.",
+  "requestFramePermissions": []
+}
